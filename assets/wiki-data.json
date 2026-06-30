@@ -1,0 +1,23 @@
+[
+  {
+    "title": "GitHub Pages 是什麼",
+    "category": "GitHub",
+    "summary": "GitHub Pages 可以把靜態網站直接從 repository 發布成公開網址。",
+    "body": "這個 wiki 不需要後端伺服器，所以很適合先放在 GitHub Pages。之後只要更新 HTML、CSS、JS 或 JSON 資料，再 push 到 GitHub，就能自動更新網站。",
+    "tags": ["GitHub", "Pages", "部署"]
+  },
+  {
+    "title": "LLM Wiki 的資料流",
+    "category": "AI Workflow",
+    "summary": "先收集資料，再讓 LLM 摘要，最後輸出成網站能讀的結構化資料。",
+    "body": "這個版本用 assets/wiki-data.json 當內容來源。未來可以寫腳本讀取 README、Markdown 筆記或程式碼說明，呼叫 LLM 產生 title、summary、body、tags，再更新 JSON。",
+    "tags": ["LLM", "JSON", "自動化"]
+  },
+  {
+    "title": "適合放進 Wiki 的內容",
+    "category": "Knowledge",
+    "summary": "專案 README、Docker 筆記、GitHub 操作流程、課堂整理都很適合。",
+    "body": "你可以把常用操作整理成文章，例如如何啟動 Docker、如何發 Pull Request、如何整理一個 GitHub 專案。這些內容累積後，就會變成自己的技術知識庫。",
+    "tags": ["筆記", "Docker", "Git"]
+  }
+]

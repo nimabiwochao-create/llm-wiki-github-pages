@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My LLM Wiki</title>
+    <meta
+      name="description"
+      content="A GitHub Pages knowledge wiki for AI-assisted notes, project docs, and learning records."
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="My LLM Wiki home">
+        <span class="brand-mark">W</span>
+        <span>My LLM Wiki</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#home">首頁</a>
+        <a href="#articles">文章</a>
+        <a href="#workflow">流程</a>
+        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">GitHub Pages Knowledge Base</p>
+          <h1>把專案、學習筆記、AI 摘要整理成自己的 Wiki。</h1>
+          <p>
+            這是一個可以直接架在 GitHub Pages 的輕量知識庫。你可以先手動整理內容，
+            之後再用 LLM 產生文章、摘要、架構筆記，存成 JSON 或 Markdown。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#articles">開始瀏覽</a>
+            <a class="button secondary" href="#workflow">看使用流程</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Wiki status">
+          <div>
+            <span class="metric">0</span>
+            <span>伺服器成本</span>
+          </div>
+          <div>
+            <span class="metric">GitHub</span>
+            <span>免費部署</span>
+          </div>
+          <div>
+            <span class="metric">JSON</span>
+            <span>可接 AI 產文</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="articles" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">Library</p>
+          <h2>知識庫文章</h2>
+        </div>
+        <div class="toolbar">
+          <label class="search-label" for="searchInput">搜尋</label>
+          <input id="searchInput" type="search" placeholder="搜尋 Git、Docker、專案筆記..." />
+          <div id="tagFilters" class="tag-filters" aria-label="Article filters"></div>
+        </div>
+        <div id="articleGrid" class="article-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="workflow" class="content-section split">
+        <div>
+          <p class="eyebrow">Workflow</p>
+          <h2>之後怎麼讓它更像 LLM Wiki</h2>
+          <p>
+            目前這版先負責「公開、漂亮、好整理」。下一步可以加一個本機或 GitHub
+            Actions 腳本，把 repo README、課堂筆記、專案資料丟給 LLM 摘要，再輸出到
+            <code>assets/wiki-data.json</code>。
+          </p>
+        </div>
+        <ol class="steps">
+          <li>
+            <strong>收集資料</strong>
+            <span>放入專案 README、筆記、程式架構說明。</span>
+          </li>
+          <li>
+            <strong>AI 產生摘要</strong>
+            <span>用 LLM 轉成文章標題、重點、標籤、內容。</span>
+          </li>
+          <li>
+            <strong>更新 JSON</strong>
+            <span>把結果寫入資料檔，網站自動顯示。</span>
+          </li>
+          <li>
+            <strong>GitHub Pages 發布</strong>
+            <span>push 到 main 後自動部署成公開網址。</span>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Built for GitHub Pages.</span>
+      <span>Update articles in <code>assets/wiki-data.json</code>.</span>
+    </footer>
+
+    <script src="assets/app.js" type="module"></script>
+  </body>
+</html>
